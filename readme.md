@@ -11,10 +11,10 @@
   <a href="https://felipecmf.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portfólio-161B22?style=for-the-badge&logo=githubpages&logoColor=58a6ff" alt="Portfólio"/>
   </a>
-  <a href="SEU_LINK_DO_LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/felipe-fernandes-126887266/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:SEU_EMAIL">
+  <a href="mailto:felipefcabral17@gmail.com">
     <img src="https://img.shields.io/badge/Email-58a6ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
@@ -27,9 +27,9 @@
 
 ### 🚀 Projetos em Destaque
 
-- **[Nome do Projeto Back-end](LINK_DO_REPOSITORIO)** — API RESTful com **Java, Spring Boot e SQL**.
-- **[Nome do Projeto Python/ML](LINK_DO_REPOSITORIO)** — Serviço com **Python e Flask**.
-- **[Nome do Projeto Front-end / Full Stack](LINK_DO_REPOSITORIO)** — Aplicação com **React, TypeScript e Docker**.
+- **[Nome do Projeto Back-end](https://github.com/Felipecmf/Juntto_Java)** — API RESTful com **Java, Spring Boot e SQL**.
+- **[Nome do Projeto Python/ML](https://github.com/Felipecmf/Junnto_IA)** — Serviço com **Python e Flask**.
+- **[Nome do Projeto Front-end / Full Stack](https://github.com/DevMode-Juntto/Front-End-Design-Engineering)** — Aplicação com **React, TypeScript e Docker**.
 
 ### 📊 Estatísticas
 
