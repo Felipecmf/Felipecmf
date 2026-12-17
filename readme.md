@@ -8,6 +8,9 @@
 - 🌍 Inglês **B2**
 
 <p>
+  <a href="https://felipecmf.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio-161B22?style=for-the-badge&logo=githubpages&logoColor=58a6ff" alt="Portfólio"/>
+  </a>
   <a href="SEU_LINK_DO_LINKEDIN" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -21,6 +24,12 @@
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,python,flask,typescript,react,javascript,mysql,docker,git,html,css" />
 </p>
+
+### 🚀 Projetos em Destaque
+
+- **[Nome do Projeto Back-end](LINK_DO_REPOSITORIO)** — API RESTful com **Java, Spring Boot e SQL**.
+- **[Nome do Projeto Python/ML](LINK_DO_REPOSITORIO)** — Serviço com **Python e Flask**.
+- **[Nome do Projeto Front-end / Full Stack](LINK_DO_REPOSITORIO)** — Aplicação com **React, TypeScript e Docker**.
 
 ### 📊 Estatísticas
 
